@@ -1,0 +1,57 @@
+body {
+    font-family: Arial;
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+    background-color: rgb(19, 18, 18);
+}
+
+input {
+    display: block;
+    margin: 10px 0;
+    padding: 8px;
+    width: 100%;
+}
+
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+ul {
+    margin-top: 20px;
+    padding: 0;
+}
+
+li {
+    list-style: none;
+    background: #f4f4f4;
+    margin: 5px 0;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.actions button {
+    margin-left: 5px;
+}
+
+p {
+    color: rgb(19, 19, 19);
+}
+form {
+    background-color: rgb(255, 255, 255);
+    display: grid;
+    padding: 100px;
+    margin: 100px 0;
+    
+}
+
+.btn {
+    display: inline-flex;
+    gap: 8px;
+}
+.btn2{
+    background-color: rgb(6, 73, 2);
+    color: white;
+}
